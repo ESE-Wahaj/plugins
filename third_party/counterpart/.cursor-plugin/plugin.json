@@ -1,0 +1,30 @@
+{
+  "name": "counterpart",
+  "displayName": "Counterpart",
+  "version": "1.0.0",
+  "description": "Counterpart is the shared memory of a software team that builds with AI agents. Your agent reads what the team decided, the notes, the shared code and what teammates work on. Ask a teammate for something and it becomes a request that the person is told about and has to accept. Needs a free Counterpart account.",
+  "author": {
+    "name": "Counterpart"
+  },
+  "homepage": "https://counter-part.org/mcp-server/",
+  "repository": "https://github.com/ESE-Wahaj/counterpart-server",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "team",
+    "memory",
+    "requests"
+  ],
+  "category": "productivity",
+  "logo": "assets/logo.png",
+  "mcpServers": "./mcp.json",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "tags": [
+    "team",
+    "memory",
+    "requests",
+    "mcp"
+  ]
+}
